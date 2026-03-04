@@ -1,0 +1,37 @@
+/* styles.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --medical-blue: #0056b3;
+  --soft-teal: #e6f2f2;
+}
+
+@keyframes pulse-animation {
+  0% {
+    box-shadow: 0 0 0 0 rgba(0, 86, 179, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 15px rgba(0, 86, 179, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(0, 86, 179, 0);
+  }
+}
+
+.pulse-btn {
+  animation: pulse-animation 2s infinite;
+}
+
+.bg-medical-blue {
+    background-color: var(--medical-blue);
+}
+
+.text-medical-blue {
+    color: var(--medical-blue);
+}
+
+.bg-soft-teal {
+    background-color: var(--soft-teal);
+}
